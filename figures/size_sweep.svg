@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 400" width="100%" style="max-width:1010px" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="1010" height="400" fill="#fcfcfb"/>
+<text x="60" y="24" font-size="15" font-weight="600" fill="#0b0b0b">Victim cache and stream buffers vs. L1D size</text>
+<g transform="translate(60,60)">
+<text x="0" y="-12" font-weight="600" fill="#0b0b0b">(a) conflict share of L1D misses, %</text>
+<line x1="0" x2="260" y1="230.0" y2="230.0" stroke="#b7b6b0"/>
+<text x="-8" y="234.0" text-anchor="end" fill="#52514e">0</text>
+<line x1="0" x2="260" y1="172.5" y2="172.5" stroke="#e4e3df"/>
+<text x="-8" y="176.5" text-anchor="end" fill="#52514e">25</text>
+<line x1="0" x2="260" y1="115.0" y2="115.0" stroke="#e4e3df"/>
+<text x="-8" y="119.0" text-anchor="end" fill="#52514e">50</text>
+<line x1="0" x2="260" y1="57.5" y2="57.5" stroke="#e4e3df"/>
+<text x="-8" y="61.5" text-anchor="end" fill="#52514e">75</text>
+<line x1="0" x2="260" y1="0.0" y2="0.0" stroke="#e4e3df"/>
+<text x="-8" y="4.0" text-anchor="end" fill="#52514e">100</text>
+<text x="0.0" y="248" text-anchor="middle" fill="#52514e">1</text>
+<text x="52.0" y="248" text-anchor="middle" fill="#52514e">2</text>
+<text x="104.0" y="248" text-anchor="middle" fill="#52514e">4</text>
+<text x="156.0" y="248" text-anchor="middle" fill="#52514e">8</text>
+<text x="208.0" y="248" text-anchor="middle" fill="#52514e">16</text>
+<text x="260.0" y="248" text-anchor="middle" fill="#52514e">32</text>
+<text x="130.0" y="266" text-anchor="middle" fill="#52514e">L1D size (KiB), 64 B lines</text>
+<polyline points="0.0,75.8 52.0,75.6 104.0,5.4 156.0,204.6 208.0,214.0 260.0,215.9" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="75.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 1: 67.0%</title></circle>
+<circle cx="52.0" cy="75.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 2: 67.1%</title></circle>
+<circle cx="104.0" cy="5.4" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 4: 97.7%</title></circle>
+<circle cx="156.0" cy="204.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 8: 11.1%</title></circle>
+<circle cx="208.0" cy="214.0" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 16: 7.0%</title></circle>
+<circle cx="260.0" cy="215.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 32: 6.1%</title></circle>
+<polyline points="0.0,44.4 52.0,46.0 104.0,2.0 156.0,3.2 208.0,213.3 260.0,215.5" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="44.4" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 1: 80.7%</title></circle>
+<circle cx="52.0" cy="46.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 2: 80.0%</title></circle>
+<circle cx="104.0" cy="2.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 4: 99.1%</title></circle>
+<circle cx="156.0" cy="3.2" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 8: 98.6%</title></circle>
+<circle cx="208.0" cy="213.3" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 16: 7.3%</title></circle>
+<circle cx="260.0" cy="215.5" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 32: 6.3%</title></circle>
+<polyline points="0.0,161.1 52.0,180.8 104.0,197.1 156.0,206.7 208.0,211.8 260.0,209.0" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="161.1" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 1: 30.0%</title></circle>
+<circle cx="52.0" cy="180.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 2: 21.4%</title></circle>
+<circle cx="104.0" cy="197.1" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 4: 14.3%</title></circle>
+<circle cx="156.0" cy="206.7" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 8: 10.1%</title></circle>
+<circle cx="208.0" cy="211.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 16: 7.9%</title></circle>
+<circle cx="260.0" cy="209.0" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 32: 9.1%</title></circle>
+<polyline points="0.0,224.6 52.0,219.7 104.0,206.2 156.0,180.2 208.0,216.0 260.0,214.5" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="224.6" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 1: 2.4%</title></circle>
+<circle cx="52.0" cy="219.7" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 2: 4.5%</title></circle>
+<circle cx="104.0" cy="206.2" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 4: 10.4%</title></circle>
+<circle cx="156.0" cy="180.2" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 8: 21.6%</title></circle>
+<circle cx="208.0" cy="216.0" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 16: 6.1%</title></circle>
+<circle cx="260.0" cy="214.5" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 32: 6.7%</title></circle>
+<polyline points="0.0,227.2 52.0,227.5 104.0,228.4 156.0,30.6 208.0,30.8 260.0,30.8" fill="none" stroke="#e87ba4" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="227.2" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 1: 1.2%</title></circle>
+<circle cx="52.0" cy="227.5" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 2: 1.1%</title></circle>
+<circle cx="104.0" cy="228.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 4: 0.7%</title></circle>
+<circle cx="156.0" cy="30.6" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 8: 86.7%</title></circle>
+<circle cx="208.0" cy="30.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 16: 86.6%</title></circle>
+<circle cx="260.0" cy="30.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 32: 86.6%</title></circle>
+<polyline points="0.0,227.9 52.0,228.3 104.0,229.1 156.0,229.4 208.0,229.6 260.0,229.7" fill="none" stroke="#008300" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="227.9" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 1: 0.9%</title></circle>
+<circle cx="52.0" cy="228.3" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 2: 0.7%</title></circle>
+<circle cx="104.0" cy="229.1" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 4: 0.4%</title></circle>
+<circle cx="156.0" cy="229.4" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 8: 0.3%</title></circle>
+<circle cx="208.0" cy="229.6" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 16: 0.2%</title></circle>
+<circle cx="260.0" cy="229.7" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 32: 0.1%</title></circle>
+</g>
+<g transform="translate(390,60)">
+<text x="0" y="-12" font-weight="600" fill="#0b0b0b">(b) conflict misses removed by VC4, %</text>
+<line x1="0" x2="260" y1="230.0" y2="230.0" stroke="#b7b6b0"/>
+<text x="-8" y="234.0" text-anchor="end" fill="#52514e">0</text>
+<line x1="0" x2="260" y1="172.5" y2="172.5" stroke="#e4e3df"/>
+<text x="-8" y="176.5" text-anchor="end" fill="#52514e">25</text>
+<line x1="0" x2="260" y1="115.0" y2="115.0" stroke="#e4e3df"/>
+<text x="-8" y="119.0" text-anchor="end" fill="#52514e">50</text>
+<line x1="0" x2="260" y1="57.5" y2="57.5" stroke="#e4e3df"/>
+<text x="-8" y="61.5" text-anchor="end" fill="#52514e">75</text>
+<line x1="0" x2="260" y1="0.0" y2="0.0" stroke="#e4e3df"/>
+<text x="-8" y="4.0" text-anchor="end" fill="#52514e">100</text>
+<text x="0.0" y="248" text-anchor="middle" fill="#52514e">1</text>
+<text x="52.0" y="248" text-anchor="middle" fill="#52514e">2</text>
+<text x="104.0" y="248" text-anchor="middle" fill="#52514e">4</text>
+<text x="156.0" y="248" text-anchor="middle" fill="#52514e">8</text>
+<text x="208.0" y="248" text-anchor="middle" fill="#52514e">16</text>
+<text x="260.0" y="248" text-anchor="middle" fill="#52514e">32</text>
+<text x="130.0" y="266" text-anchor="middle" fill="#52514e">L1D size (KiB), 64 B lines</text>
+<polyline points="0.0,0.1 52.0,0.1 104.0,25.7" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="0.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 1: 100.0%</title></circle>
+<circle cx="52.0" cy="0.1" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 2: 99.9%</title></circle>
+<circle cx="104.0" cy="25.7" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 4: 88.8%</title></circle>
+<polyline points="0.0,0.0 52.0,0.1 104.0,14.4 156.0,16.1" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="0.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 1: 100.0%</title></circle>
+<circle cx="52.0" cy="0.1" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 2: 100.0%</title></circle>
+<circle cx="104.0" cy="14.4" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 4: 93.7%</title></circle>
+<circle cx="156.0" cy="16.1" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 8: 93.0%</title></circle>
+<polyline points="0.0,3.7 52.0,13.3 104.0,26.9 156.0,52.8 208.0,77.5 260.0,136.2" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="3.7" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 1: 98.4%</title></circle>
+<circle cx="52.0" cy="13.3" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 2: 94.2%</title></circle>
+<circle cx="104.0" cy="26.9" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 4: 88.3%</title></circle>
+<circle cx="156.0" cy="52.8" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 8: 77.1%</title></circle>
+<circle cx="208.0" cy="77.5" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 16: 66.3%</title></circle>
+<circle cx="260.0" cy="136.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 32: 40.8%</title></circle>
+<polyline points="0.0,127.4 52.0,193.0 104.0,197.0 156.0,211.5" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="127.4" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 1: 44.6%</title></circle>
+<circle cx="52.0" cy="193.0" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 2: 16.1%</title></circle>
+<circle cx="104.0" cy="197.0" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 4: 14.4%</title></circle>
+<circle cx="156.0" cy="211.5" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 8: 8.0%</title></circle>
+<polyline points="0.0,2.3 52.0,9.8 104.0,13.4 156.0,229.4 208.0,229.7 260.0,229.8" fill="none" stroke="#e87ba4" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="2.3" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 1: 99.0%</title></circle>
+<circle cx="52.0" cy="9.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 2: 95.8%</title></circle>
+<circle cx="104.0" cy="13.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 4: 94.2%</title></circle>
+<circle cx="156.0" cy="229.4" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 8: 0.2%</title></circle>
+<circle cx="208.0" cy="229.7" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 16: 0.1%</title></circle>
+<circle cx="260.0" cy="229.8" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 32: 0.1%</title></circle>
+<polyline points="0.0,15.9 52.0,40.5" fill="none" stroke="#008300" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="15.9" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 1: 93.1%</title></circle>
+<circle cx="52.0" cy="40.5" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 2: 82.4%</title></circle>
+</g>
+<g transform="translate(720,60)">
+<text x="0" y="-12" font-weight="600" fill="#0b0b0b">(c) IPC speedup, VC4 + filtered 4x4 SB, %</text>
+<line x1="0" x2="260" y1="230.0" y2="230.0" stroke="#b7b6b0"/>
+<text x="-8" y="234.0" text-anchor="end" fill="#52514e">0</text>
+<line x1="0" x2="260" y1="184.0" y2="184.0" stroke="#e4e3df"/>
+<text x="-8" y="188.0" text-anchor="end" fill="#52514e">25</text>
+<line x1="0" x2="260" y1="138.0" y2="138.0" stroke="#e4e3df"/>
+<text x="-8" y="142.0" text-anchor="end" fill="#52514e">50</text>
+<line x1="0" x2="260" y1="92.0" y2="92.0" stroke="#e4e3df"/>
+<text x="-8" y="96.0" text-anchor="end" fill="#52514e">75</text>
+<line x1="0" x2="260" y1="46.0" y2="46.0" stroke="#e4e3df"/>
+<text x="-8" y="50.0" text-anchor="end" fill="#52514e">100</text>
+<line x1="0" x2="260" y1="0.0" y2="0.0" stroke="#e4e3df"/>
+<text x="-8" y="4.0" text-anchor="end" fill="#52514e">125</text>
+<text x="0.0" y="248" text-anchor="middle" fill="#52514e">1</text>
+<text x="52.0" y="248" text-anchor="middle" fill="#52514e">2</text>
+<text x="104.0" y="248" text-anchor="middle" fill="#52514e">4</text>
+<text x="156.0" y="248" text-anchor="middle" fill="#52514e">8</text>
+<text x="208.0" y="248" text-anchor="middle" fill="#52514e">16</text>
+<text x="260.0" y="248" text-anchor="middle" fill="#52514e">32</text>
+<text x="130.0" y="266" text-anchor="middle" fill="#52514e">L1D size (KiB), 64 B lines</text>
+<polyline points="0.0,95.6 52.0,95.9 104.0,109.8 156.0,215.9 208.0,216.2 260.0,216.2" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="95.6" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 1: 73.1%</title></circle>
+<circle cx="52.0" cy="95.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 2: 72.9%</title></circle>
+<circle cx="104.0" cy="109.8" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 4: 65.3%</title></circle>
+<circle cx="156.0" cy="215.9" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 8: 7.7%</title></circle>
+<circle cx="208.0" cy="216.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 16: 7.5%</title></circle>
+<circle cx="260.0" cy="216.2" r="4" fill="#2a78d6" stroke="#fcfcfb" stroke-width="2"><title>conflict K=2, 32: 7.5%</title></circle>
+<polyline points="0.0,41.6 52.0,49.6 104.0,50.1 156.0,105.5 208.0,215.0 260.0,215.0" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="41.6" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 1: 102.4%</title></circle>
+<circle cx="52.0" cy="49.6" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 2: 98.0%</title></circle>
+<circle cx="104.0" cy="50.1" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 4: 97.8%</title></circle>
+<circle cx="156.0" cy="105.5" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 8: 67.7%</title></circle>
+<circle cx="208.0" cy="215.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 16: 8.2%</title></circle>
+<circle cx="260.0" cy="215.0" r="4" fill="#eb6834" stroke="#fcfcfb" stroke-width="2"><title>conflict K=4, 32: 8.2%</title></circle>
+<polyline points="0.0,222.2 52.0,224.6 104.0,225.9 156.0,226.9 208.0,227.1 260.0,227.2" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="222.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 1: 4.2%</title></circle>
+<circle cx="52.0" cy="224.6" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 2: 2.9%</title></circle>
+<circle cx="104.0" cy="225.9" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 4: 2.3%</title></circle>
+<circle cx="156.0" cy="226.9" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 8: 1.7%</title></circle>
+<circle cx="208.0" cy="227.1" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 16: 1.6%</title></circle>
+<circle cx="260.0" cy="227.2" r="4" fill="#1baf7a" stroke="#fcfcfb" stroke-width="2"><title>qsort, 32: 1.5%</title></circle>
+<polyline points="0.0,226.8 52.0,226.9 104.0,226.1 156.0,225.9 208.0,225.2 260.0,225.2" fill="none" stroke="#eda100" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="226.8" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 1: 1.7%</title></circle>
+<circle cx="52.0" cy="226.9" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 2: 1.7%</title></circle>
+<circle cx="104.0" cy="226.1" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 4: 2.1%</title></circle>
+<circle cx="156.0" cy="225.9" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 8: 2.2%</title></circle>
+<circle cx="208.0" cy="225.2" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 16: 2.6%</title></circle>
+<circle cx="260.0" cy="225.2" r="4" fill="#eda100" stroke="#fcfcfb" stroke-width="2"><title>ptrchase, 32: 2.6%</title></circle>
+<polyline points="0.0,221.0 52.0,220.9 104.0,221.2 156.0,221.9 208.0,222.2 260.0,222.3" fill="none" stroke="#e87ba4" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="221.0" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 1: 4.9%</title></circle>
+<circle cx="52.0" cy="220.9" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 2: 4.9%</title></circle>
+<circle cx="104.0" cy="221.2" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 4: 4.8%</title></circle>
+<circle cx="156.0" cy="221.9" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 8: 4.4%</title></circle>
+<circle cx="208.0" cy="222.2" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 16: 4.2%</title></circle>
+<circle cx="260.0" cy="222.3" r="4" fill="#e87ba4" stroke="#fcfcfb" stroke-width="2"><title>matmul, 32: 4.2%</title></circle>
+<polyline points="0.0,172.5 52.0,172.6 104.0,172.6 156.0,172.7 208.0,172.5 260.0,172.3" fill="none" stroke="#008300" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="0.0" cy="172.5" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 1: 31.2%</title></circle>
+<circle cx="52.0" cy="172.6" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 2: 31.2%</title></circle>
+<circle cx="104.0" cy="172.6" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 4: 31.2%</title></circle>
+<circle cx="156.0" cy="172.7" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 8: 31.1%</title></circle>
+<circle cx="208.0" cy="172.5" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 16: 31.2%</title></circle>
+<circle cx="260.0" cy="172.3" r="4" fill="#008300" stroke="#fcfcfb" stroke-width="2"><title>stream, 32: 31.3%</title></circle>
+</g>
+<line x1="60" x2="78" y1="378" y2="378" stroke="#2a78d6" stroke-width="2"/>
+<circle cx="69" cy="378" r="4" fill="#2a78d6"/>
+<text x="84" y="382" fill="#0b0b0b">conflict K=2</text>
+<line x1="204.4" x2="222.4" y1="378" y2="378" stroke="#eb6834" stroke-width="2"/>
+<circle cx="213.4" cy="378" r="4" fill="#eb6834"/>
+<text x="228.4" y="382" fill="#0b0b0b">conflict K=4</text>
+<line x1="348.8" x2="366.8" y1="378" y2="378" stroke="#1baf7a" stroke-width="2"/>
+<circle cx="357.8" cy="378" r="4" fill="#1baf7a"/>
+<text x="372.8" y="382" fill="#0b0b0b">qsort</text>
+<line x1="442.8" x2="460.8" y1="378" y2="378" stroke="#eda100" stroke-width="2"/>
+<circle cx="451.8" cy="378" r="4" fill="#eda100"/>
+<text x="466.8" y="382" fill="#0b0b0b">ptrchase</text>
+<line x1="558.4" x2="576.4" y1="378" y2="378" stroke="#e87ba4" stroke-width="2"/>
+<circle cx="567.4" cy="378" r="4" fill="#e87ba4"/>
+<text x="582.4" y="382" fill="#0b0b0b">matmul</text>
+<line x1="659.6" x2="677.6" y1="378" y2="378" stroke="#008300" stroke-width="2"/>
+<circle cx="668.6" cy="378" r="4" fill="#008300"/>
+<text x="683.6" y="382" fill="#0b0b0b">stream</text>
+</svg>

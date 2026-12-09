@@ -1,0 +1,7 @@
+# ECE 401 Fall 2026 -- Jouppi victim cache (original student work)
+
+Import('*')
+
+SimObject('VictimCache.py', sim_objects=['VictimCache'])
+Source('victim_cache.cc')
+DebugFlag('VictimCache')

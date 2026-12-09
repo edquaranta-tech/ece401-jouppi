@@ -1,0 +1,7 @@
+# ECE 401 Fall 2026 -- 3C miss classifier probe.
+
+Import('*')
+
+SimObject('MissClassifier.py', sim_objects=['MissClassifier'])
+Source('miss_classifier.cc')
+DebugFlag('MissClassifier')
